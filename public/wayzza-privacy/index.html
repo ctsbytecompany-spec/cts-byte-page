@@ -219,7 +219,7 @@
 
     <main>
       <div class="container">
-        <p class="last-updated"><strong>Last updated: June 2026</strong></p>
+        <p class="last-updated"><strong>Last updated: 28 August 2026</strong> · Android app <code>com.ctsbyte.wayzza</code></p>
 
         <section class="toc">
           <h3>Table of Contents</h3>
@@ -259,16 +259,13 @@
           <p>Wayzza collects the following data when you use the app:</p>
           <ul>
             <li>
-              <strong>Location Data (GPS):</strong> Your GPS coordinates, altitude, speed, and accuracy when you actively track a route or use background location tracking.
+              <strong>Location Data (GPS):</strong> Precise GPS coordinates (latitude, longitude), time, altitude, speed, and accuracy when you actively track a route. If you grant background (“Allow all the time”) permission, recording can continue while the app is minimized or the screen is off. Location is not collected when tracking is stopped.
             </li>
             <li>
               <strong>Route Information:</strong> Route names, start/end times, distance traveled, and duration.
             </li>
             <li>
-              <strong>Device Information:</strong> Device type and OS version (used only for app compatibility and crash reporting).
-            </li>
-            <li>
-              <strong>Purchase Information:</strong> When you subscribe to the Pro plan, billing data is processed through Google Play and RevenueCat (we do not store payment details).
+              <strong>Purchase Information:</strong> When you subscribe to the Pro plan, billing data is processed through Google Play and RevenueCat. We do not store payment card details.
             </li>
           </ul>
           <div class="contact-section">
@@ -331,8 +328,7 @@
             </li>
           </ul>
           <p>
-            <strong>Note:</strong> These permissions are used exclusively for tracking routes and providing map display. 
-            We do not use them for any other purpose.
+            <strong>Note:</strong> Location permissions are used only to record and display routes. We do not use them for advertising or profiling.
           </p>
         </section>
 
@@ -340,8 +336,8 @@
           <h2>Third-Party Services</h2>
           <p>
             <strong>Map Display:</strong> Wayzza uses <strong>MapLibre GL</strong> (open-source) and <strong>OpenFreeMap</strong> 
-            to display maps and map tiles. These services may collect usage statistics according to their own privacy policies. 
-            No personal data is shared beyond what is necessary to render the map on your screen.
+            to display maps and map tiles. These services may process network requests (such as your IP address) according to their own privacy policies.
+            Wayzza does not send your saved routes to OpenFreeMap as an export.
           </p>
           <p>
             <strong>Billing & Subscriptions:</strong> Wayzza Pro subscriptions are managed through:
@@ -351,7 +347,7 @@
             <li><strong>RevenueCat:</strong> Verifies subscription status and manages license tokens. See <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a>.</li>
           </ul>
           <p>
-            <strong>What we do NOT use:</strong> Wayzza does not use Google Analytics, Firebase, Crashlytics, or other analytics platforms that collect personal data.
+            <strong>What we do NOT use:</strong> Wayzza does not use Google Analytics, Firebase, Crashlytics, or other analytics platforms. We do not send crash reports or device identifiers to CTS Byte servers.
           </p>
         </section>
 

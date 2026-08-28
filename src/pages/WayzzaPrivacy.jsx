@@ -21,7 +21,8 @@ export function WayzzaPrivacy() {
           <ul>
             <li><strong>{t.wayzza1Location}</strong> {t.wayzza1LocationDesc}</li>
             <li><strong>{t.wayzza1Route}</strong> {t.wayzza1RouteDesc}</li>
-            <li><strong>{t.wayzza1Device}</strong> {t.wayzza1DeviceDesc}</li>
+            <li><strong>{t.wayzza1Purchase}</strong> {t.wayzza1PurchaseDesc}</li>
+            <li><strong>{t.wayzza1Diagnostics}</strong> {t.wayzza1DiagnosticsDesc}</li>
           </ul>
           <p><strong>{t.wayzza1Important}</strong> {t.wayzza1ImportantDesc}</p>
 
@@ -42,6 +43,7 @@ export function WayzzaPrivacy() {
           <ul>
             <li><strong>{t.wayzza4Loc}</strong> {t.wayzza4LocDesc}</li>
             <li><strong>{t.wayzza4Bg}</strong> {t.wayzza4BgDesc}</li>
+            <li><strong>{t.wayzza4File}</strong> {t.wayzza4FileDesc}</li>
           </ul>
           <p>{t.wayzza4Note}</p>
 
