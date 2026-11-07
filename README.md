@@ -4,6 +4,7 @@
 
 - **Strona główna** (`/`) - Main Page
 - **Wayzza Privacy** (`/wayzza-privacy`) - Privacy Policy Page for application "Wayzza"
+- **Signalize Privacy** (`/signalize-privacy`) - Privacy Policy Page for application "Signalize"
 
 ## 📦 Build i deploy
 

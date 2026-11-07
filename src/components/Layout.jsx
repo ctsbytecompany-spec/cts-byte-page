@@ -13,6 +13,7 @@ export function Layout({ children }) {
               CTS Byte
             </Link>
             <Link href="/wayzza-privacy" activeClassName="active">{t.navWayzzaPrivacy}</Link>
+            <Link href="/signalize-privacy" activeClassName="active">{t.navSignalizePrivacy}</Link>
             <span class="lang-switcher">
               <button
                 type="button"
@@ -41,6 +42,8 @@ export function Layout({ children }) {
             {t.footerCopyright}
             {' | '}
             <Link href="/wayzza-privacy">{t.footerWayzzaPrivacy}</Link>
+            {' | '}
+            <Link href="/signalize-privacy">{t.footerSignalizePrivacy}</Link>
           </p>
         </div>
       </footer>
