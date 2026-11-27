@@ -14,6 +14,7 @@ export function Layout({ children }) {
             </Link>
             <Link href="/wayzza-privacy" activeClassName="active">{t.navWayzzaPrivacy}</Link>
             <Link href="/signalize-privacy" activeClassName="active">{t.navSignalizePrivacy}</Link>
+            <Link href="/cts-player-privacy" activeClassName="active">{t.navCtsPlayerPrivacy}</Link>
             <span class="lang-switcher">
               <button
                 type="button"
@@ -44,6 +45,8 @@ export function Layout({ children }) {
             <Link href="/wayzza-privacy">{t.footerWayzzaPrivacy}</Link>
             {' | '}
             <Link href="/signalize-privacy">{t.footerSignalizePrivacy}</Link>
+            {' | '}
+            <Link href="/cts-player-privacy">{t.footerCtsPlayerPrivacy}</Link>
           </p>
         </div>
       </footer>
