@@ -17,6 +17,17 @@ export function SignalizePrivacy() {
           <p><strong>{t.sigLastUpdated}</strong></p>
           <p>{t.sigIntro}</p>
 
+          <h2 id="usuniecie-konta">{t.sigDeleteTitle}</h2>
+          <p>{t.sigDeleteIntro}</p>
+          <p>{t.sigDeleteInApp}</p>
+          <p>
+            {t.sigDeleteEmail}{' '}
+            <a href="mailto:ctsbytecompany@gmail.com">ctsbytecompany@gmail.com</a>.{' '}
+            {t.sigDeleteEmailRest}
+          </p>
+          <p>{t.sigDeleteAfter}</p>
+          <p>{t.sigDeleteKept}</p>
+
           <h2>{t.sig1Title}</h2>
           <ul>
             <li><strong>{t.sig1Email}</strong> {t.sig1EmailDesc}</li>
