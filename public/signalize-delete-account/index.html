@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Delete your account | Signalize</title>
+    <meta name="description" content="How to delete your Signalize account and the data linked to it." />
+    <meta property="og:title" content="Delete your Signalize account" />
+    <meta property="og:description" content="How to delete your Signalize account and the data linked to it." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ctsbyte.com/signalize-delete-account/#delete-account" />
+    <link rel="canonical" href="https://ctsbyte.com/signalize-delete-account/#delete-account" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body {
+        font-family: Inter, "Segoe UI", system-ui, sans-serif;
+        line-height: 1.6;
+        color: #e8ebe3;
+        background: #1a1410;
+      }
+      a { color: #ff8c42; }
+      .wrap { width: min(720px, 92%); margin: 0 auto; }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        padding: 20px 0;
+        border-bottom: 1px solid #2d2620;
+      }
+      .brand { color: #fff; font-weight: 700; text-decoration: none; }
+      .langs { display: flex; gap: 8px; }
+      .langs button {
+        background: transparent;
+        color: #e8ebe3;
+        border: 1px solid #2d2620;
+        border-radius: 999px;
+        padding: 6px 12px;
+        cursor: pointer;
+      }
+      .langs button.active {
+        background: #ff8c42;
+        color: #1a1410;
+        border-color: #ff8c42;
+      }
+      main { padding: 32px 0 64px; }
+      h1 { font-size: 2rem; margin-bottom: 16px; }
+      p { margin-bottom: 14px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="brand" href="https://ctsbyte.com/">CTS Byte</a>
+        <div class="langs">
+          <button type="button" id="btn-en" class="active">ENG</button>
+          <button type="button" id="btn-pl">PL</button>
+        </div>
+      </header>
+      <main>
+        <article id="delete-account">
+          <div class="lang en">
+            <h1>Delete your account</h1>
+            <p>Signalize is an app by CTS Byte. You can delete the account and the data linked to it in two ways.</p>
+            <p>In the app: Settings, Dangerous, “Delete account”. Confirming signs you out of this phone. The account is deleted after 7 days. Signing in with the same address before that date stops the deletion.</p>
+            <p>Without the app, email <a href="mailto:ctsbytecompany@gmail.com">ctsbytecompany@gmail.com</a>. Include the Signalize account address and say that you are asking for the account to be deleted.</p>
+            <p>After those 7 days we delete the account, email address, status, contacts, invitations, and device tokens. Other people lose you from their contact list.</p>
+            <p>During those 7 days we keep the email address and the deletion date. A widget on someone else’s phone stays, with a note that the account is unavailable.</p>
+          </div>
+          <div class="lang pl" hidden>
+            <h1>Usuwanie konta</h1>
+            <p>Signalize to aplikacja CTS Byte. Konto i powiązane dane można usunąć na dwa sposoby.</p>
+            <p>W aplikacji: Ustawienia, sekcja Niebezpieczne, „Usuń konto”. Potwierdzenie wylogowuje z tego telefonu. Konto jest kasowane po 7 dniach. Logowanie tym samym adresem przed tym terminem zatrzymuje usuwanie.</p>
+            <p>Bez aplikacji napisz na <a href="mailto:ctsbytecompany@gmail.com">ctsbytecompany@gmail.com</a>. Podaj adres konta Signalize i napisz, że prosisz o usunięcie konta.</p>
+            <p>Po tych 7 dniach znikają konto, adres e-mail, status, kontakty, zaproszenia i tokeny urządzeń. U innych osób znikasz z listy kontaktów.</p>
+            <p>Przez te 7 dni zostają adres e-mail i termin usunięcia. Widżet na telefonie innej osoby zostaje, z informacją, że konto jest niedostępne.</p>
+          </div>
+        </article>
+      </main>
+    </div>
+    <script>
+      const enBtn = document.getElementById("btn-en")
+      const plBtn = document.getElementById("btn-pl")
+
+      function setLang(lang) {
+        document.documentElement.lang = lang
+        document.querySelectorAll(".lang").forEach((el) => {
+          el.hidden = !el.classList.contains(lang)
+        })
+        enBtn.classList.toggle("active", lang === "en")
+        plBtn.classList.toggle("active", lang === "pl")
+      }
+
+      enBtn.addEventListener("click", () => setLang("en"))
+      plBtn.addEventListener("click", () => setLang("pl"))
+      setLang("en")
+    </script>
+  </body>
+</html>
